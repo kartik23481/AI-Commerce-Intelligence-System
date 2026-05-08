@@ -346,14 +346,5 @@ Slow-cycle  (laptops, phones, appliances)  →  0.03 – 0.05
 - [ ] Hybrid ranking pipelines (semantic + collaborative)
 - [ ] Session-level personalization analytics
 
----
-
-## Status
-
-> **Local testing phase.**
-> Backend via ngrok tunnel · Frontend on localhost · Storage via local JSON.
-> Cloud migration is the next planned phase.
-
----
 
 *Built to demonstrate how semantic retrieval, behavioral learning, adaptive preference memory, and vector databases combine into a commerce intelligence system that genuinely evolves with user behavior over time.*
